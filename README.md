@@ -1,5 +1,7 @@
 # Critical-Care-Risk-API
 
+[![Docker Pulls](https://img.shields.io/docker/pulls/jahnavik186/icu-early-risk-predictor?style=for-the-badge&logo=docker)](https://hub.docker.com/r/jahnavik186/icu-early-risk-predictor)
+
 FastAPI service for predicting ICU patient risk from numeric feature inputs using a pre-trained scikit-learn model.
 
 ## Features
